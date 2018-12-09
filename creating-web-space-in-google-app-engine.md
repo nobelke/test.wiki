@@ -26,6 +26,9 @@ install editor "atom" to interact with github
 [atom](https://atom.io/)
 
 install [google cloud SDK](https://cloud.google.com/sdk/)  
+  
+pip install --upgrade google-cloud-storage  
+
 install [google cloud client]()
 
 
