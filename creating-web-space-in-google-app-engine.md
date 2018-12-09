@@ -14,4 +14,8 @@ adapt path variable start -> configure -> system & security -> system -> advance
 add: c:\python27\scripts 
   
 2) install virtual environment:  
-      pip install --upgrade virtualenv
+      pip install --upgrade virtualenv  
+
+run python3 environment  
+
+virtualenv --python "C:\Users\peter\AppData\Local\Programs\Python\Python37-32\python.exe" env
