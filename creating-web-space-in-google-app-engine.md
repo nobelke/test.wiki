@@ -24,3 +24,6 @@ stop env: deactivate
 
 install editor "atom" to interact with github
 [atom](https://atom.io/)
+
+install [google cloud SDK](https://cloud.google.com/sdk/)
+
