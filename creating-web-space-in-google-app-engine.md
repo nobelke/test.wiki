@@ -20,5 +20,7 @@ run python3 environment
 
 virtualenv --python "C:\Users\peter\AppData\Local\Programs\Python\Python37-32\python.exe" env  
 .\env\Scripts\activate  
-stop env: deactivate
+stop env: deactivate  
+
+install editor "atom" to interact with github
 
